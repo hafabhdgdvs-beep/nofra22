@@ -1,0 +1,47 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+package-lock.json
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+.runtime
+dist
+dist-ssr
+.output
+.vinxi
+.tanstack/**
+.nitro
+*.local
+.env
+.env.*
+!.env.example
+.secret-delete
+
+# Local reference material (the source archive contains an embedded .env).
+/Luxe Apparel Studio.zip
+/ChatGPT Image Jul 15, 2026, 08_51_29 PM (1).png
+/ChatGPT Image Jul 15, 2026, 08_51_30 PM (2).png
+/ChatGPT Image Jul 15, 2026, 08_51_30 PM (3).png
+
+# Wrangler / Cloudflare
+.wrangler/
+.dev.vars
+
+# Local Supabase CLI link metadata.
+/supabase/.temp/
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
